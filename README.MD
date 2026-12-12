@@ -1,9 +1,9 @@
-# 🌍 Air Quality Forecast Lab
+# 🌍 AI powered Air Quality Forecasting and Monitoring System
 ### An End-to-End Air Quality Analysis, Machine Learning & Deep Learning Forecasting Project
 
 ## 📌 About the Project
 
-Air Quality Forecast Lab is an interactive data science and machine learning project designed to understand air pollution patterns and predict future Air Quality Index (AQI) values.
+Air Quality Forecast Monitoring system  is an interactive data science and machine learning project designed to understand air pollution patterns and predict future Air Quality Index (AQI) values.
 
 Air pollution is one of the major environmental challenges affecting people's daily lives. Changes in traffic, weather conditions, industrial activities, and seasonal patterns can influence air quality. However, raw air-quality readings are not always easy to understand.
 
